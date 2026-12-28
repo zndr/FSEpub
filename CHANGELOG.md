@@ -1,5 +1,37 @@
 # Changelog
 
+## [3.4.0] - 2026-12-28
+
+Questa versione controlla meglio **che cosa viene inviato all'intelligenza artificiale** e ferma l'invio quando nel testo resta un dato che identifica il paziente. L'analisi di più referti è più veloce, il confronto terapie non perde più farmaci e gli errori di collegamento a Edge e alla posta sono spiegati meglio.
+
+### Corretto
+
+- **L'invio all'IA si ferma se resta un dato del paziente.** Prima di ogni invio il testo già anonimizzato viene ricontrollato: codice fiscale, recapiti, indirizzo, dati anagrafici e nome del paziente bloccano l'invio, e il referto va letto dal PDF. Un possibile nome di medico o struttura produce solo un avviso. Se il paziente non è identificato con certezza, il controllo è più severo.
+- **Indirizzi tolti per intero** anche con il numero civico a capo, con le iniziali attaccate al cognome («Via A.Cognome») o con un numero nel nome («Via 4 Novembre»). Le vie di somministrazione («via e.v.», «per os») restano nel testo.
+- **Una data dubbia non fa più scartare tutta l'analisi.** Se la sintesi contiene una data assente dal referto, al suo posto compare «[data da verificare]» e l'analisi si conserva, con un avviso.
+- **I referti non analizzati si vedono.** Il riepilogo indica quanti sono stati bloccati, quanti sono senza analisi IA e quanti hanno date da verificare.
+- **Confronto terapie: nessun farmaco sparisce più.** I farmaci della lettera non riconosciuti, o con più dosaggi, restano visibili nella scheda e nel PDF. Un avviso segnala se dalla lettera non si legge alcuna terapia.
+- **Il download si ferma se il codice fiscale non è leggibile** sul portale, e la risposta tardiva di un documento precedente viene ignorata.
+- **Edge non risponde: il messaggio ora è quello giusto.** Se il collegamento è attivo ma Edge non risponde in tempo, il programma riprova e poi invita a cliccare «Consenti» nella finestra di Edge. Prima dava le istruzioni di attivazione, come se il collegamento fosse spento.
+- **Posta: conta solo l'indirizzo esatto del mittente**, nuovo (`notifiche.idpc@regione.lombardia.it`) o vecchio (`servizio_notifica@crs.lombardia.it`), non più il nome visualizzato.
+- **Posta: una email illeggibile viene saltata e segnalata** senza fermare la ricerca. Se cade la connessione il programma si ricollega; se non riesce mostra un errore, non un conteggio parziale.
+- **Posta: l'eliminazione di una notifica non rimuove più messaggi marcati da altri programmi** sui server che non sanno eliminarne uno solo.
+- **Il log su disco non contiene più il nome del paziente** nelle righe sui file rinominati e sui testi salvati.
+- **Allegazione in Millewin:** «Lascia a me l'OK finale» vale anche su un accertamento già presente, ed Esc non chiude più la finestra durante un'operazione.
+
+### Aggiunto
+
+- **Analisi più veloce:** fino a tre referti insieme. Anche il download è più rapido, perché non c'è più un'attesa fissa di tre secondi per documento.
+- **Tipo di referto sotto il nome del paziente** nel report (pronto soccorso, laboratorio, visita, imaging...).
+- **Finestra di interpretazione:** la riga di stato distingue «anonimizzazione» e «invio», e l'esito viene scritto in `interpretazione.log`.
+- **Nuova icona e schermata di avvio** con la versione e l'avanzamento.
+
+### Note per l'aggiornamento
+
+- **Alcuni referti possono risultare bloccati** e vanno letti dal PDF: è voluto, quando nel testo resta per esempio una parte del domicilio.
+- I log già presenti sul computer non vengono modificati: quelli vecchi possono contenere nomi di pazienti.
+- L'anonimizzazione riconosce le forme note di indirizzi e nomi: un dato scritto in una forma insolita può ancora sfuggire.
+
 ## [3.2.6] - 2026-09-10
 
 ### Aggiunto
