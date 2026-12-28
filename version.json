@@ -1,8 +1,8 @@
 {
-    "Version": "3.3.2",
-    "ReleaseNotes": "Regione Lombardia ha cambiato l'indirizzo da cui partono le notifiche dei referti e il formato del link. Le versioni precedenti scartano le nuove email e rispondono \"Nessuna email con referti non letti da scaricare\" anche quando i referti ci sono. Aggiornamento consigliato a tutti.\n\n1) Riconosciute le notifiche dal nuovo mittente notifiche.idpc@regione.lombardia.it; il vecchio resta valido. 2) Riconosciuto il nuovo formato del link al fascicolo. 3) Il contatore delle email usa le stesse regole del download. 4) Una email malformata non blocca piu' lo scaricamento.\n\nLe notifiche ancora non lette vengono recuperate al primo download; quelle gia' aperte nel programma di posta vanno segnate come \"da leggere\".",
-    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.3.2/FSE_Processor_Setup_3.3.2_QT6.exe",
-    "ReleaseDate": "2026-12-27",
-    "Sha256Hash": "97c1fe4bcff643815d49eb628a8bb81806a0d7ebbcec4622f80130b6d44ad67f",
-    "FileSize": 92325302
+    "Version": "3.4.0",
+    "ReleaseNotes": "Questa versione controlla meglio che cosa viene inviato all'intelligenza artificiale e ferma l'invio quando nel testo resta un dato che identifica il paziente.\n\n1) Anonimizzazione piu' completa, con un secondo controllo prima di ogni invio; i referti bloccati sono indicati nel riepilogo e vanno letti dal PDF. 2) Una data dubbia nella sintesi diventa \"[data da verificare]\" e l'analisi si conserva. 3) Confronto terapie: i farmaci non riconosciuti restano visibili. 4) Fino a tre referti analizzati insieme e download piu' rapido. 5) Se Edge non risponde, il messaggio invita a cliccare \"Consenti\". 6) Posta: una email illeggibile o una caduta di connessione non fanno piu' perdere notifiche.\n\nAlcuni referti possono risultare bloccati: e' voluto.",
+    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.0/FSE_Processor_Setup_3.4.0_QT6.exe",
+    "ReleaseDate": "2026-12-28",
+    "Sha256Hash": "88c04c4af533b38713fafea7505e7e450cd80194d3f18a06ada3afa4ef1e0575",
+    "FileSize": 94200683
 }
