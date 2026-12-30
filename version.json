@@ -1,8 +1,8 @@
 {
-    "Version": "3.4.0",
-    "ReleaseNotes": "Questa versione controlla meglio che cosa viene inviato all'intelligenza artificiale e ferma l'invio quando nel testo resta un dato che identifica il paziente.\n\n1) Anonimizzazione piu' completa, con un secondo controllo prima di ogni invio; i referti bloccati sono indicati nel riepilogo e vanno letti dal PDF. 2) Una data dubbia nella sintesi diventa \"[data da verificare]\" e l'analisi si conserva. 3) Confronto terapie: i farmaci non riconosciuti restano visibili. 4) Fino a tre referti analizzati insieme e download piu' rapido. 5) Se Edge non risponde, il messaggio invita a cliccare \"Consenti\". 6) Posta: una email illeggibile o una caduta di connessione non fanno piu' perdere notifiche.\n\nAlcuni referti possono risultare bloccati: e' voluto.",
-    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.0/FSE_Processor_Setup_3.4.0_QT6.exe",
-    "ReleaseDate": "2026-12-28",
-    "Sha256Hash": "88c04c4af533b38713fafea7505e7e450cd80194d3f18a06ada3afa4ef1e0575",
-    "FileSize": 94200683
+    "Version": "3.4.1",
+    "ReleaseNotes": "Questa versione corregge i blocchi eccessivi dell'analisi IA introdotti dalla 3.4.0 e rende piu' sicura l'attribuzione dei referti ai pazienti.\n\n1) I PDF scelti a mano o rinominati e il testo incollato non si bloccano piu' per il nome di un medico o di una struttura: compare solo un avviso. I dati del paziente continuano a fermare l'invio. 2) Dopo ogni download il codice fiscale scritto nel PDF viene confrontato con quello atteso: un referto di un'altra persona non viene salvato. 3) L'errore nel servizio di consenso non fa piu' saltare il paziente successivo. 4) Nel report finale compaiono nome e motivo di ogni paziente non scaricato per errore di consenso.",
+    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.1/FSE_Processor_Setup_3.4.1_QT6.exe",
+    "ReleaseDate": "2026-12-30",
+    "Sha256Hash": "a9e523c67af9b7ea02400b9a6c8b0060f1893e59b88f109ae2ed799a8a7614fd",
+    "FileSize": 94211074
 }
