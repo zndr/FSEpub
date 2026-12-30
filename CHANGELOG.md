@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.4.1] - 2026-12-30
+
+Questa versione corregge i blocchi eccessivi dell'analisi IA introdotti dalla 3.4.0 e rende più sicura l'attribuzione dei referti ai pazienti.
+
+### Corretto
+
+- **L'invio all'IA non si blocca più sui PDF scelti a mano o rinominati.** Dalla 3.4.0, senza il codice fiscale nel nome del file, bastava il nome di un medico o una parola non riconosciuta a fermare l'invio. Ora il paziente si riconosce anche dal documento, quando nome e codice fiscale concordano e non sono presentati come quelli di un medico. I dati del paziente continuano a bloccare l'invio.
+- **Referti extra-SISS: un nome dubbio non ferma più l'invio.** Se il testo incollato o il PDF non ha un codice fiscale nel nome del file, il possibile nome di un medico, di una struttura o di un'altra persona produce solo un avviso.
+- **Un referto non può più finire al paziente sbagliato.** Dopo ogni download il programma confronta il codice fiscale scritto nel PDF con quello atteso. Se il PDF riporta solo codici fiscali diversi, ricarica la pagina e riprova; se non basta, il file non viene salvato, compare nel riepilogo e la notifica resta da rileggere. I PDF senza codice fiscale si scaricano come prima.
+- **Errore di consenso attribuito alla persona giusta.** Quando il portale nega l'accesso a un paziente, il testo rosso «Errore nel servizio di consenso» restava sulla pagina e faceva saltare anche il paziente successivo, pur accessibile. Ora la pagina viene ripulita prima di ogni nuova ricerca, l'errore si riconosce appena compare e si passa subito oltre.
+- **Nel report finale nome e motivo:** ogni paziente saltato compare una sola volta, con «Non scaricato: Errore consenso». Nella ricerca per paziente il nome viene letto da Millewin, se disponibile.
+- **Meno falsi allarmi:** frasi come «la paziente: eupnoica a riposo», «Firma del paziente: ____» o «su internet all'indirizzo» non vengono più scambiate per dati anagrafici.
+
 ## [3.4.0] - 2026-12-28
 
 Questa versione controlla meglio **che cosa viene inviato all'intelligenza artificiale** e ferma l'invio quando nel testo resta un dato che identifica il paziente. L'analisi di più referti è più veloce, il confronto terapie non perde più farmaci e gli errori di collegamento a Edge e alla posta sono spiegati meglio.
