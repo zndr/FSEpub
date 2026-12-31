@@ -1,8 +1,8 @@
 {
-    "Version": "3.4.2",
-    "ReleaseNotes": "Nella scheda Referti SISS c'e' il nuovo pulsante \"Interpreta un referto\": apre la stessa finestra del menu Strumenti, per analizzare con l'IA un referto a scelta senza avviare un download. La guida utente e' aggiornata.",
-    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.2/FSE_Processor_Setup_3.4.2_QT6.exe",
+    "Version": "3.4.3",
+    "ReleaseNotes": "Guida utente riscritta e aggiornata: nuove sezioni su allegazione in Millewin, controlli su paziente e privacy, resoconto finale e impostazioni, con schermate rifatte. Corretta un'icona poco leggibile nella scelta del lettore PDF.",
+    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.3/FSE_Processor_Setup_3.4.3_QT6.exe",
     "ReleaseDate": "2026-12-31",
-    "Sha256Hash": "273a234617ab5c18307f12085aeb6ed0e2989d16aecaf41a7801396de33b153f",
-    "FileSize": 94219561
+    "Sha256Hash": "e8eba426708f23a3808e42d671679a6d9bf8e1f35eedf9c9936de1fee92e088c",
+    "FileSize": 94514556
 }
