@@ -1,8 +1,8 @@
 {
-    "Version": "3.4.1",
-    "ReleaseNotes": "Questa versione corregge i blocchi eccessivi dell'analisi IA introdotti dalla 3.4.0 e rende piu' sicura l'attribuzione dei referti ai pazienti.\n\n1) I PDF scelti a mano o rinominati e il testo incollato non si bloccano piu' per il nome di un medico o di una struttura: compare solo un avviso. I dati del paziente continuano a fermare l'invio. 2) Dopo ogni download il codice fiscale scritto nel PDF viene confrontato con quello atteso: un referto di un'altra persona non viene salvato. 3) L'errore nel servizio di consenso non fa piu' saltare il paziente successivo. 4) Nel report finale compaiono nome e motivo di ogni paziente non scaricato per errore di consenso.",
-    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.1/FSE_Processor_Setup_3.4.1_QT6.exe",
-    "ReleaseDate": "2026-12-30",
-    "Sha256Hash": "a9e523c67af9b7ea02400b9a6c8b0060f1893e59b88f109ae2ed799a8a7614fd",
-    "FileSize": 94211074
+    "Version": "3.4.2",
+    "ReleaseNotes": "Nella scheda Referti SISS c'e' il nuovo pulsante \"Interpreta un referto\": apre la stessa finestra del menu Strumenti, per analizzare con l'IA un referto a scelta senza avviare un download. La guida utente e' aggiornata.",
+    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.2/FSE_Processor_Setup_3.4.2_QT6.exe",
+    "ReleaseDate": "2026-12-31",
+    "Sha256Hash": "273a234617ab5c18307f12085aeb6ed0e2989d16aecaf41a7801396de33b153f",
+    "FileSize": 94219561
 }
