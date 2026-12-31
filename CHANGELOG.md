@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.4.3] - 2026-12-31
+
+### Migliorato
+
+- **Guida utente riscritta** e allineata alla versione attuale. Nuove sezioni su allegazione in Millewin, controllo del paziente, controllo prima dell'invio all'IA, resoconto finale, archivio dei reperti e impostazioni. Tolte le indicazioni superate su riavvio di Edge, scelta del browser e certificato della posta. Tutte le schermate dell'app sono state rifatte con l'aspetto reale.
+
+### Corretto
+
+- Icona di «Annulla» poco leggibile nella finestra di scelta del lettore PDF.
+
 ## [3.4.2] - 2026-12-31
 
 ### Aggiunto
