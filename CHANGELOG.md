@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.4.2] - 2026-12-31
+
+### Aggiunto
+
+- **Pulsante «Interpreta un referto» nella scheda Referti SISS.** Apre la stessa finestra della voce di menu Strumenti > Interpreta un referto, per analizzare con l'IA un referto a scelta senza avviare un download. È sempre attivo, qualunque sia la modalità di elaborazione del testo.
+
+### Migliorato
+
+- **Guida utente:** descritti i pulsanti per l'analisi dei referti e aggiornate le schermate della scheda Referti SISS.
+
 ## [3.4.1] - 2026-12-30
 
 Questa versione corregge i blocchi eccessivi dell'analisi IA introdotti dalla 3.4.0 e rende più sicura l'attribuzione dei referti ai pazienti.
