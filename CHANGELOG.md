@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.4.4] - 2027-01-02
+
+### Migliorato
+
+- **Millewin chiuso e Millewin senza paziente aperto hanno ora messaggi diversi.** Con «Sincro automatico» attivo l'avviso compare una sola volta nel riquadro dei messaggi; prima non compariva nulla.
+- **Più tempo per autorizzare Edge.** Il programma aspetta il clic su «Consenti» fino a 60 secondi, con una sola richiesta, e lo ricorda subito nel riquadro dei messaggi. Prima faceva due richieste da 15 secondi e un clic sulla prima poteva andare a vuoto.
+- **Edge aperto ma con il collegamento fermo: il programma dice di riavviarlo.** Prima riproponeva le istruzioni di attivazione, come se il collegamento non fosse mai stato attivato.
+- **Guida utente:** aggiunta la schermata della richiesta di autorizzazione di Edge e spiegato cosa succede se si clicca «Annulla».
+
+### Corretto
+
+- **Si apre il fascicolo del paziente attuale, non di quello precedente.** Se durante l'attesa dell'autorizzazione di Edge si cambia paziente in Millewin, il programma apre il fascicolo del nuovo paziente e lo segnala nel riquadro dei messaggi. Un codice fiscale scritto a mano non viene sostituito. Se il paziente non è più leggibile in Millewin, il fascicolo non si apre; per un codice fiscale rimasto nel campo da una lettura precedente il programma chiede conferma.
+- **«Annulla» in Edge ferma davvero il collegamento.** In alcuni casi il programma provava comunque a collegarsi a un altro browser o riapriva Edge.
+- **Nuovo tentativo con «Sincro automatico» attivo:** se il collegamento non riesce, «FSE del paziente» torna disponibile per riprovare.
+- **«FSE del paziente» restava disattivato dopo il primo uso** sui computer senza Millewin.
+- **Priamo:** l'invito a cliccare «Consenti» in Edge ora compare anche durante la connessione a Priamo.
+- **Millewin non leggibile:** un messaggio dedicato invita a scrivere a mano il codice fiscale; prima risultava «nessun paziente aperto».
+- **Edge «chiuso» ma ancora attivo in background: ora il programma apre una finestra e si collega.** Senza una finestra Edge non poteva mostrare la richiesta di autorizzazione e rifiutava il collegamento, mentre il programma invitava a cliccare un «Consenti» che non compariva.
+
 ## [3.4.3] - 2026-12-31
 
 ### Migliorato
