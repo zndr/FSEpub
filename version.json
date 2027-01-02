@@ -1,8 +1,8 @@
 {
-    "Version": "3.4.3",
-    "ReleaseNotes": "Guida utente riscritta e aggiornata: nuove sezioni su allegazione in Millewin, controlli su paziente e privacy, resoconto finale e impostazioni, con schermate rifatte. Corretta un'icona poco leggibile nella scelta del lettore PDF.",
-    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.3/FSE_Processor_Setup_3.4.3_QT6.exe",
-    "ReleaseDate": "2026-12-31",
-    "Sha256Hash": "e8eba426708f23a3808e42d671679a6d9bf8e1f35eedf9c9936de1fee92e088c",
-    "FileSize": 94514556
+    "Version": "3.4.4",
+    "ReleaseNotes": "Collegamento a Edge piu' affidabile: 60 secondi per cliccare Consenti e apertura automatica di una finestra se Edge e' attivo solo in background. Controllo sul paziente: se in Millewin cambia o non e' piu' leggibile, il programma apre quello attuale, si ferma o chiede conferma. Messaggi piu' chiari.",
+    "DownloadUrl": "https://github.com/zndr/FSEpub/releases/download/v3.4.4/FSE_Processor_Setup_3.4.4_QT6.exe",
+    "ReleaseDate": "2027-01-02",
+    "Sha256Hash": "6d205a58b661d6c07b11cf61ded99a73f48874df546b55da7c06cee88881de69",
+    "FileSize": 92898318
 }
